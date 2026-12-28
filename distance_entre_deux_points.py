@@ -1,6 +1,6 @@
 import math
 
-# ==> 
+# ==> calcule la distance entre deux points
 x1 = int(input(" entrer x1 : "))
 y1 = int(input(" entrer y1 : "))
 x2 = int(input(" entrer x2 : "))
